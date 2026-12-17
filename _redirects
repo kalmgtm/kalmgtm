@@ -1,4 +1,4 @@
-# Redirect old pages to new sections
+# Old pages from the staffing offer, retired Dec 2026. 301 to the homepage so old links don't 404.
 /work/blc       /#about  301!
 /work/blc/      /#about  301!
 /staffing       /        301!
@@ -8,3 +8,5 @@
 /work           /        301!
 /work/          /        301!
 /work/*         /        301!
+/success        /        301!
+/success.html   /        301!
