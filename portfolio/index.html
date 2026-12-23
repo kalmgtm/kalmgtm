@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Lauren Laftsidis: selected work</title>
+<meta name="description" content="Outbound systems and AI workflows built by Lauren Laftsidis.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0c0c0b;--surface:#171716;--border:#2c2c29;--mid:#a8a8a0;--light:#c8c8c0;--white:#f0ede6;--accent:#c9a96e;--serif:'Cormorant Garamond',Georgia,serif}
+body{background:var(--bg);color:var(--light);font:16px/1.65 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:4px}a:hover{color:var(--white)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0}
+.logo{font:300 28px var(--serif);letter-spacing:.06em;color:var(--white);text-decoration:none}.logo span{color:var(--accent)}
+h1,h2{font-family:var(--serif);font-weight:300;color:var(--white);line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,76px);max-width:15ch;margin:88px 0 24px}h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:16px}
+h3{font-size:16px;font-weight:600;color:var(--white);margin-bottom:8px}
+.lead{max-width:58ch;font-size:18px}section{padding:72px 0;border-top:1px solid var(--border)}.hero{border:0;padding:0 0 72px}
+section>p{max-width:64ch}section>p+p{margin-top:14px}.note{color:var(--mid);font-size:14px}
+.step{display:grid;grid-template-columns:220px 1fr;gap:16px 48px;padding:32px 0;border-top:1px solid var(--border)}
+.steps{margin-top:40px}.step>div:first-child p{color:var(--mid);font-size:14px}
+.out{min-width:0;max-width:62ch}.out ul{padding-left:20px}.out li+li{margin-top:8px}
+.mail{background:var(--surface);padding:24px 28px;border-radius:6px}.mail p+p{margin-top:12px}.mail .subj{color:var(--mid);font-size:14px}
+.mail+.mail{margin-top:16px}.scroll{overflow-x:auto;margin-top:8px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+td,th{text-align:left;vertical-align:top;padding:12px 20px 12px 0;border-bottom:1px solid var(--border)}th{color:var(--mid);font-weight:500}td:first-child{color:var(--white)}
+.case{display:grid;grid-template-columns:1fr 1.3fr;gap:24px 64px}.case .big{font:300 clamp(44px,6vw,64px)/1 var(--serif);color:var(--accent)}.case .big+p{color:var(--mid);margin-top:8px}.case p+p{margin-top:14px}
+footer{padding:48px 0 72px;border-top:1px solid var(--border)}
+@media(max-width:720px){.wrap{padding:0 20px}h1{margin-top:56px}section{padding:52px 0}.step,.case{grid-template-columns:1fr}.mail{padding:20px}}
+</style></head><body><div class="wrap">
+<header><a class="logo" href="/">Kalm <span>GTM</span></a><a href="mailto:lauren@kalmgtm.com">Email Lauren</a></header>
+<main>
+<section class="hero"><h1>Outbound systems, built and used by the same person.</h1>
+<p class="lead">I'm Lauren Laftsidis, a GTM engineer in Chicago. I build the research, targeting and follow-up behind outbound, then use it to start real sales conversations.</p></section>
+
+<section><h2>Demo: outbound for a healthcare AI company</h2>
+<p>This system checks which clinics are likely to need help with prior authorization (getting an insurer's approval before treatment). It researches them, drafts the email and drafts a response when they reply. AI does the reading and writing. Fixed rules decide who qualifies, and every email is meant to be approved by a person.</p>
+<p class="note">The companies, people and replies are fictional. Approval is simulated and nothing was sent. The research and emails are real AI output from one run. <a href="https://github.com/kalmgtm/gtm-toolkit/tree/main/outbound-engine">See the code</a>.</p>
+<div class="steps">
+<div class="step"><div><h3>Research</h3><p>Every quote is checked against its source.</p></div><div class="out"><p>Alderway Orthopedics opened its ninth and tenth clinics in December 2026 and is advertising four Prior Authorization Specialist openings to submit and track imaging and surgery authorizations.</p><ul style="margin-top:12px"><li>“Alderway Orthopedics opened its ninth and tenth clinics this month.”</li><li>“The group now schedules about 1,400 surgical consults a month across Ohio and Indiana.”</li></ul></div></div>
+<div class="step"><div><h3>Personalized email</h3><p>Checked for length, wording and numbers that aren't in the source. A person approves it.</p></div><div class="out"><div class="mail"><p class="subj">Subject: prior auth hiring</p><p>Hi Dana,</p><p>Alderway opened its ninth and tenth clinics in December and is hiring four prior authorization specialists. My guess is that imaging and surgery requests are taking up more staff time as you grow, though I could be wrong.</p><p>Example Health AI reads the chart, fills in the payer&#x27;s form and lists any missing evidence, so your staff can review and submit each request.</p><p>Are those four roles new positions or replacements?</p></div></div></div>
+<div class="step"><div><h3>Reply</h3><p>When the system doesn't know an answer, it says so.</p></div><div class="out"><div class="mail"><p class="subj">Dana replies</p><p>This is timely, we&#x27;re drowning in auths after the new clinics. Can you do a call the week of January 4? Also, does it work with athenahealth?</p></div><div class="mail"><p class="subj">Drafted response</p><p>Hi Dana,</p><p>Happy to do a call the week of January 4. Would Monday the 4th or Tuesday the 5th suit you, and what time works best?</p><p>I don&#x27;t have a confirmed answer on athenahealth, so I will find out and let you know.</p><p>It would also help to hear which requests are taking the most staff time.</p></div></div></div>
+<div class="step"><div><h3>Follow-up</h3><p>A different account that went quiet. One follow-up, with a new point.</p></div><div class="out"><div class="mail"><p class="subj">Drafted for five business days later</p><p>Hi Morgan,</p><p>For a dermatology patient waiting on a biologic, one missing chart detail could push back the start date. Catching it before the request goes out may help avoid that.</p><p>Worth a look before the new programs open? If not, a quick &quot;no&quot; is fine.</p></div></div></div>
+<div class="step"><div><h3>Report</h3><p>Eight accounts went in. Three were stopped before any AI was used.</p></div><div class="out"><div class="scroll"><table><tr><th>Account</th><th>Status</th><th>Reason</th></tr><tr><td>Alderway Orthopedics</td><td>Booking a call</td><td>Asked for a call the week of January 4</td></tr><tr><td>Brightmoor Cardiology</td><td>Follow up later</td><td>Busy with a records migration, so contact in April</td></tr><tr><td>Corvane Infusion Centers</td><td>Answer objection</td><td>Tried a similar tool that made mistakes</td></tr><tr><td>Dunmere Pain &amp; Spine</td><td>Do not contact</td><td>Asked to be removed</td></tr><tr><td>Eastlake Dermatology Partners</td><td>Follow-up drafted</td><td>No reply, so one follow-up is waiting for approval</td></tr><tr><td>Fenwick Regional Hospital</td><td>Not a fit</td><td>Hospital system, too large</td></tr><tr><td>Granby ENT Associates</td><td>On hold</td><td>Evidence is ten months old</td></tr><tr><td>Hollis Eye Institute</td><td>Needs review</td><td>Article was about a different company</td></tr></table></div></div></div>
+</div></section>
+
+<section><h2>Proxon</h2><div class="case"><div><p class="big">$100K</p><p>pipeline in four months, no paid ads</p></div><div>
+<p>Proxon is a YC-backed startup that helps companies see what their AI tools are doing and costing. I was the first GTM hire.</p>
+<p>The hard part was finding companies that already had the problem. I built a workflow with Claude Code and the Exa API that looked for public evidence of AI in production and scored more than 1,000 contacts.</p>
+<p>Using AI to analyze our discovery calls changed the plan. Operations leaders outside tech were struggling to track what their companies spent on AI, so I changed who I prioritized and how I approached them.</p></div></div></section>
+
+<section><h2>Bottom Line Concepts</h2><div class="case"><div><p class="big">$5.2M</p><p>pipeline and $1M closed over three years, on about $400 a month in software</p></div><div>
+<p>Bottom Line Concepts helped businesses claim a government tax credit. I built and ran its outbound program.</p>
+<p>Public PPP loan records showed which businesses were likely to qualify, which gave me a specific reason to reach out.</p>
+<p>When more emails started landing in spam, I traced it to sending too many from each mailbox. I set up new domains, warmed them for three weeks and grew from 10 to 1,000 emails a day.</p></div></div></section>
+</main>
+<footer><p>See more of my code on <a href="https://github.com/kalmgtm/gtm-toolkit">GitHub</a>, connect on <a href="https://linkedin.com/in/laurenlaftsidis">LinkedIn</a>, or <a href="mailto:lauren@kalmgtm.com">email me</a>.</p></footer>
+</div></body></html>
