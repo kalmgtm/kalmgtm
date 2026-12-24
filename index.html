@@ -115,13 +115,57 @@
     /* HERO */
     .hero {
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 60px;
+      align-items: center;
       padding: 120px 48px 60px;
       position: relative;
       overflow: hidden;
     }
+    /* STAT CARD */
+    .hero-right {
+      display: flex;
+      justify-content: flex-end;
+      opacity: 0;
+      transform: translateY(24px);
+      animation: fadeUp 0.9s cubic-bezier(0.22,1,0.36,1) 0.3s forwards;
+    }
+    .stat-card {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 48px;
+      width: 340px;
+      position: relative;
+    }
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+    }
+    .stat-item { margin-bottom: 36px; }
+    .stat-item:last-child { margin-bottom: 0; }
+    .stat-num {
+      font-variant-numeric: lining-nums;
+      font-family: var(--serif);
+      font-size: 52px;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-num span { color: var(--accent); }
+    .stat-label {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--mid);
+    }
+    .stat-divider { height: 1px; background: var(--border); margin: 28px 0; }
+    .stat-source { font-size: 13px; color: var(--mid); margin-top: 28px; }
     .hero::after {
       content: '';
       position: absolute;
@@ -622,7 +666,9 @@
         padding: 24px; gap: 20px;
       }
       nav.menu-open .nav-links a { font-size: 13px; }
-      .hero { padding: 100px 24px 60px; }
+      .hero { grid-template-columns: 1fr; padding: 100px 24px 100px; gap: 24px; }
+      .hero-right { justify-content: flex-start; }
+      .stat-card { width: 100%; }
       section { padding: 72px 24px 80px; }
       .how-header, .services-header { grid-template-columns: 1fr; gap: 40px; }
       .steps { grid-template-columns: 1fr; }
@@ -708,6 +754,20 @@
 
       <div class="hero-actions">
         <a href="https://calendly.com/lauren-kalmgtm/30min" class="btn-primary">Book a Conversation</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="stat-card">
+        <div class="stat-item">
+          <div class="stat-num"><span>$5.2</span>M</div>
+          <div class="stat-label">In pipeline</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num"><span>$1</span>M+</div>
+          <div class="stat-label">Closed</div>
+        </div>
+        <p class="stat-source">Results for Bottom Line Concepts</p>
       </div>
     </div>
   </section>
@@ -811,8 +871,9 @@
       <div class="section-label reveal">About</div>
       <h2 class="section-heading reveal" style="margin-bottom: 28px;">Who you'll <em>work with.</em></h2>
       <div class="reveal" style="font-size: 17px; color: var(--mid); line-height: 1.85; max-width: 680px;">
-        <p style="margin-bottom: 20px;">You'll work directly with Lauren, from the first conversation through every build. The person who maps your process is the person who builds it.</p>
-        <p>Lauren is a GTM engineer with a background in sales and building revenue systems, and she builds the AI workflows hands-on. Based in Chicago, working with businesses remotely.</p>
+        <p style="margin-bottom: 20px;">You'll work directly with Lauren, a GTM engineer with a background in sales and revenue systems.</p>
+        <p style="margin-bottom: 20px;">She takes the time to understand how you sell, where opportunities slip through the cracks, and what could work better. Then she builds and manages the AI systems that make it happen.</p>
+        <p>Based in Chicago. Working with businesses remotely.</p>
       </div>
     </div>
   </section>
