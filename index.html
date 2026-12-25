@@ -10,6 +10,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kalmgtm.com/" />
   <meta property="og:site_name" content="Kalm GTM" />
+  <meta property="og:image" content="https://kalmgtm.com/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kalm GTM: Build the machine that sells." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -669,10 +674,10 @@
       }
       nav.menu-open .nav-links a { font-size: 13px; }
       .hero { grid-template-columns: 1fr; padding: 100px 24px 100px; gap: 24px; }
-      /* Results box starts just behind the sticky button: 100px hero padding + 72px of the button bar */
-      .hero { gap: 0; }
-      .hero-top { margin-bottom: 0; padding-bottom: 48px; min-height: calc(100vh - 172px); min-height: calc(100svh - 172px); }
+      .hero { gap: 0; align-items: start; align-content: start; }
+      .hero-top { margin-bottom: 20px; }
       .hero-right { justify-content: flex-start; }
+      .hero .hero-actions { display: none; } /* the sticky button covers this on mobile */
       .stat-card { width: 100%; transition: opacity 0.35s; }
       /* Hidden until the first scroll, so it never shows behind Safari's floating toolbar */
       .stat-card.wait { opacity: 0; }
@@ -698,7 +703,7 @@
   <nav id="nav">
     <a href="/" class="nav-logo">Kalm <span>GTM</span></a>
     <ul class="nav-links">
-      <li><a href="#what">What We Do</a></li>
+      <li><a href="#what">What I Do</a></li>
       <li><a href="#fit">Who It's For</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="tel:3126005353">Call</a></li>
@@ -773,7 +778,7 @@
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
-          <div class="stat-num"><span>$1</span>M+</div>
+          <div class="stat-num"><span>$1</span>M</div>
           <div class="stat-label">Closed</div>
         </div>
       </div>
@@ -785,7 +790,7 @@
     <div class="how-inner">
       <div class="how-header">
         <div>
-          <div class="section-label reveal">What We Do</div>
+          <div class="section-label reveal">What I Do</div>
           <h2 class="section-heading reveal">Identify. Engage.<br><em>Automate. Optimize.</em></h2>
         </div>
       </div>
@@ -794,7 +799,7 @@
           <div class="step-num">01</div>
           <span class="step-icon">&#11049;</span>
           <div class="step-title">Identify</div>
-          <p class="step-desc">Find companies that look like your best customers and uncover signals that suggest they're ready to buy.</p>
+          <p class="step-desc">Find companies that look like your best customers and spot the ones likely to need you now.</p>
         </div>
         <div class="step reveal">
           <div class="step-num">02</div>
@@ -879,8 +884,8 @@
       <div class="section-label reveal">About</div>
       <h2 class="section-heading reveal" style="margin-bottom: 28px;">Who you'll <em>work with.</em></h2>
       <div class="reveal" style="font-size: 17px; color: var(--mid); line-height: 1.85; max-width: 680px;">
-        <p style="margin-bottom: 20px;">You'll work directly with Lauren, a GTM engineer with a background in sales and revenue systems.</p>
-        <p style="margin-bottom: 20px;">She takes the time to understand how you sell, where opportunities slip through the cracks, and what could work better. Then she builds and manages the AI systems that make it happen.</p>
+        <p style="margin-bottom: 20px;">I'm Lauren, a GTM engineer with a background in sales and revenue systems. You'll work directly with me.</p>
+        <p style="margin-bottom: 20px;">I take the time to understand how you sell, where opportunities slip through the cracks, and what could work better. Then I build and manage the AI systems that make it happen.</p>
         <p>Based in Chicago. Working with businesses remotely.</p>
       </div>
     </div>
@@ -894,7 +899,7 @@
       <div class="roles-grid">
         <div class="role-col reveal">
           <div class="role-col-title">Bottom Line Concepts</div>
-          <p class="step-desc" style="font-size: 14px;">Built an outbound sales system from zero. $5.2M in pipeline and $1M+ closed, on about $400 a month in tools.</p>
+          <p class="step-desc" style="font-size: 14px;">Built an outbound sales system from zero. $5.2M in pipeline and $1M closed over three years, on about $400 a month in tools.</p>
         </div>
         <div class="role-col reveal">
           <div class="role-col-title">Proxon</div>
