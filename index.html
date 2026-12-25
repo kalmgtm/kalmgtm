@@ -165,7 +165,6 @@
       color: var(--mid);
     }
     .stat-divider { height: 1px; background: var(--border); margin: 28px 0; }
-    .stat-source { font-size: 13px; color: var(--mid); margin-top: 28px; }
     .hero::after {
       content: '';
       position: absolute;
@@ -670,6 +669,8 @@
       }
       nav.menu-open .nav-links a { font-size: 13px; }
       .hero { grid-template-columns: 1fr; padding: 100px 24px 100px; gap: 24px; }
+      /* Fill the first screen so the results box starts below it */
+      .hero-top { min-height: calc(100vh - 100px); min-height: calc(100svh - 100px); }
       .hero-right { justify-content: flex-start; }
       .stat-card { width: 100%; }
       section { padding: 72px 24px 80px; }
@@ -770,7 +771,6 @@
           <div class="stat-num"><span>$1</span>M+</div>
           <div class="stat-label">Closed</div>
         </div>
-        <p class="stat-source">Results for Bottom Line Concepts</p>
       </div>
     </div>
   </section>
