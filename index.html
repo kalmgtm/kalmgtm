@@ -673,7 +673,9 @@
       .hero { gap: 0; }
       .hero-top { margin-bottom: 0; padding-bottom: 48px; min-height: calc(100vh - 172px); min-height: calc(100svh - 172px); }
       .hero-right { justify-content: flex-start; }
-      .stat-card { width: 100%; }
+      .stat-card { width: 100%; transition: opacity 0.35s; }
+      /* Hidden until the first scroll, so it never shows behind Safari's floating toolbar */
+      .stat-card.wait { opacity: 0; }
       section { padding: 72px 24px 80px; }
       .how-header, .services-header { grid-template-columns: 1fr; gap: 40px; }
       .steps { grid-template-columns: 1fr; }
@@ -683,6 +685,8 @@
       .form-row { grid-template-columns: 1fr; }
       footer { flex-direction: column; gap: 20px; text-align: center; padding: 32px 24px; padding-bottom: 100px; }
       .mobile-sticky { display: block; }
+      /* Extends the bar's background down behind Safari's floating toolbar */
+      .mobile-sticky::after { content: ''; position: absolute; top: 100%; left: 0; right: 0; height: 140px; background: var(--surface); }
       .audit-table { font-size: 12px; }
       .audit-table th, .audit-table td { padding: 10px 10px; }
     }
@@ -958,6 +962,12 @@
     window.addEventListener('scroll', function() {
       nav.classList.toggle('scrolled', window.scrollY > 40);
     });
+
+    // Mobile: show the results box on first scroll
+    var statCard = document.querySelector('.stat-card');
+    function showStats() { statCard.classList.toggle('wait', window.scrollY < 8); }
+    showStats();
+    window.addEventListener('scroll', showStats, { passive: true });
 
     // Hamburger menu
     document.querySelector('.nav-hamburger').addEventListener('click', function() {
