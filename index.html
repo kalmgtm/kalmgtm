@@ -669,8 +669,9 @@
       }
       nav.menu-open .nav-links a { font-size: 13px; }
       .hero { grid-template-columns: 1fr; padding: 100px 24px 100px; gap: 24px; }
-      /* Fill the first screen so the results box starts below it */
-      .hero-top { min-height: calc(100vh - 100px); min-height: calc(100svh - 100px); }
+      /* Results box starts just behind the sticky button: 100px hero padding + 72px of the button bar */
+      .hero { gap: 0; }
+      .hero-top { margin-bottom: 0; padding-bottom: 48px; min-height: calc(100vh - 172px); min-height: calc(100svh - 172px); }
       .hero-right { justify-content: flex-start; }
       .stat-card { width: 100%; }
       section { padding: 72px 24px 80px; }
